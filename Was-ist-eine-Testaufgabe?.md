@@ -11,4 +11,4 @@ Fragen und Instruktionen, die dem Lernen dienen, verzichten oft auf die Auswertu
 ## Abgrenzung zur Prüfungsaufgabe
 Jede Testaufgabe kann auch als Prüfungsaufgabe eingesetzt werden, denn sie erlaubt verlässlich Rückschlüsse auf das Leistungsniveau der Testperson. Prüfungen dienen allerdings stets primär der Leistungsermittlung einzelner Personen, und die Bewertung durch Lehrkräfte muss nicht vollständig standardisiert werden. Daher unterscheiden sich Lernstandserhebungen deutlich von Prüfungen, sowohl in den Durchführungsmodalitäten als auch in der Auswertungsmethodik.
 
-Die Antworten bei Prüfungsaufgaben sind - vor allem in höheren Jahrgängen - oft längere Texte, deren Bewertung nur begrenzt vergleichbar ist. Sie werden oft auch mit einem differenzierten Punktesystem bewertet. Ein einfaches "richtig" und "falsch" ist eher selten.
+Die Antworten bei Prüfungsaufgaben sind - vor allem in höheren Jahrgängen - oft längere Texte, deren Bewertung nur begrenzt vergleichbar ist. Sie werden oft auch über ein differenziertes Punktesystem bewertet - ein einfaches "Richtig" und "Falsch" ist selten.
