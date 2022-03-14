@@ -1,0 +1,7 @@
+Dieses Wiki dient der Erarbeitung eines Metadatenprofils für Testaufgaben im [VERA](https://www.iqb.hu-berlin.de/vera/)-Kontext. Die hier Beteiligten sehen dies als eine erste Annäherung, um dann später das Ergebnis über die existierenden Projekte von [DINI-AG-KIM](https://github.com/dini-ag-kim/amb) und [FWU/SODIX](https://www.sodix.de/) nutzbar zu machen. Es wird hier vor allem eine inhaltliche Diskussion geführt - die Übersetzung in eher techniklastige Semantik erfolgt später.
+
+Der Bedarf für diese Vorklärung ergibt sich aus zwei Entwicklungen:
+* Das [IQB](https://www.iqb.hu-berlin.de/tba/online/) wird für den Durchgang 2023 die VERA-Aufgaben vollständig auch im Online-Format ausliefern. Mit dem Durchgang 2024 ist geplant, diese Aufgaben umfassend mit Metadaten zu versehen. Ziel ist hierbei, die IQB-interne Verwaltung der Testaufgaben (sog. Item Banking) zu unterstützen sowie die Verlinkung mit Lernressourcen anhand des Befundes aus einer Lernstandserhebung zu verbessern.
+* Einige Länder bereiten eine umfassende Überarbeitung ihrer Datenbanken für Testaufgaben vor. Diese Datenbanken gehen mit ihrem Bestand weit über VERA hinaus und sollen stärker auf das Online-Format ausgerichtet werden.
+
+Für Nachfragen hierzu wenden Sie sich bitte an [Martin Mechtel (IQB)](mailto:mechtel@iqb.hu-berlin.de).
