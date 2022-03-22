@@ -1,3 +1,5 @@
+Bildungsstandards für die erste Fremdsprache (Englisch/Französisch) für den Haupt- und Mittleren Schulabschluss
+
 # Kompetenzbereiche
 
 > Diese Kompetenzbereiche sind in dieser Struktur nicht am IQB operationalisiert, d. h. Aufgaben und Items enthalten keine Bezüge auf diese Bereiche. Statt dessen werden am IQB vier abweichende Kompetenzbereiche verwendet (s. u.).
@@ -38,7 +40,7 @@ ID: 20, Datentyp: listsingleselect
 * Schreiben
 * Hörsehverstehen
 
-# Standards für Kompetenzbereiche
+# Standards für Kompetenzbereiche Hauptschulabschluss
 
 > Diese Bildungsstandards sind nicht am IQB operationalisiert, d. h. Aufgaben und Items enthalten keine Bezüge auf diese Standards. Statt dessen sind Merkmale verwendet wie Lese-/Hörstil, Kognitiver Fokus, Kognitiver Prozess und Information implizit (s. u.).
 
@@ -123,6 +125,22 @@ ID: 20, Datentyp: listsingleselect
         * 4.6.c - für sie förderliche Lernbedingungen erkennen und nutzen, ihre Lernarbeit organisieren und die Zeit einteilen,
         * 4.6.d - ihren eigenen Lernfortschritt ggf. in einem Portfolio dokumentieren
         * 4.6.e - den Nutzen der Fremdsprache für persönliche und berufliche Kontakte einschätzen.
+
+# Standards für Kompetenzbereiche Mittlerer Schulabschluss (Auszug Leseverstehen)
+
+> Diese Bildungsstandards sind nicht am IQB operationalisiert, d. h. Aufgaben und Items enthalten keine Bezüge auf diese Standards. Statt dessen sind Merkmale verwendet wie Lese-/Hörstil, Kognitiver Fokus, Kognitiver Prozess und Information implizit (s. u.).
+
+* 1 - Kommunikative Fertigkeiten
+    * [...]
+    * 1.2 - Leseverstehen
+        *  *Englisch: Die Schülerinnen und Schüler können weitgehend selbstständig verschiedene Texte aus Themenfeldern ihres Interessen- und Erfahrungsbereiches lesen und verstehen (B1+).*
+        * *Französisch: Die Schülerinnen und Schüler können verschiedene unkomplizierte Texte aus Themenfeldern ihres Interessen- und Erfahrungsbereiches lesen und verstehen (B1).*
+        * 1.2.a - Korrespondenz lesen, die sich auf das eigene Interessengebiet bezieht und die wesentliche Aussage erfassen (B2),
+        * 1.2.b - klar formulierte Anweisungen, unkomplizierte Anleitungen, Hinweise und Vorschriften verstehen (B1/ B2),
+        * 1.2.c - längere Texte nach gewünschten Informationen durchsuchen und Informationen aus verschiedenen Texten zusammentragen, um eine bestimmte Aufgabe zu lösen (B1+),
+        * 1.2.d - in kürzeren literarischen Texten (z. B. Short Stories) die wesentlichen Aussagen erfassen und diese zusammentragen, um eine bestimmte Aufgabe zu lösen (B1),
+        * 1.2.e - die Aussagen einfacher literarischer Texte verstehen,
+        * 1.2.f - in klar geschriebenen argumentativen Texten zu vertrauten Themen die wesentlichen Schlussfolgerungen erkennen, z. B. in Zeitungsartikeln (B1/ B1+). 
 
 # Lese-/Hörstil IQB
 
