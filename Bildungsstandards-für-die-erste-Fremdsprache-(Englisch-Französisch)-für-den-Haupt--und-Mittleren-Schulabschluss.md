@@ -44,7 +44,7 @@ ID: 20, Datentyp: listsingleselect
 
 > Diese Bildungsstandards sind nicht am IQB operationalisiert, d. h. Aufgaben und Items enthalten keine Bezüge auf diese Standards. Statt dessen sind Merkmale verwendet wie Lese-/Hörstil, Kognitiver Fokus, Kognitiver Prozess und Information implizit (s. u.).
 
-> Die folgende Liste ist nur für den **Hauptschulabschluss** gültig. Für den Mittleren Schulabschluss gilt die gleiche Struktur, die Formulierungen weichen aber teilweise stark ab. Die in Klammern angegebenen Bezüge zu Kompetenzniveaus sind angehoben (A2, B1, B1+, B2). Außerdem wird an mehreren Stellen unterschieden zwischen Englisch und Französisch.
+> Die folgende Liste ist nur für den Hauptschulabschluss gültig. Für den Mittleren Schulabschluss gilt die gleiche Struktur, die Formulierungen weichen aber teilweise stark ab. Die in Klammern angegebenen Bezüge zu Kompetenzniveaus sind angehoben (A2, B1, B1+, B2). Außerdem wird an mehreren Stellen unterschieden zwischen Englisch und Französisch (s. u. Auszug zu Leseverstehen).
 
 * 1 - Kommunikative Fertigkeiten
     * 1.1 - Hör- und Hör-/Sehverstehen
