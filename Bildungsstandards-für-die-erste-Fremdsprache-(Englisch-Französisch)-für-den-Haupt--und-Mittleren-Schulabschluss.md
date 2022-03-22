@@ -50,22 +50,28 @@ ID: 20, Datentyp: listsingleselect
         * 1.1.b - das Wesentliche von kurzen, klaren und einfachen Durchsagen und Mitteilungen erfassen (A2),
         * 1.1.c - die Hauptinformationen von kurzen, langsam und deutlich gesprochenen Tonaufnahmen über vorhersehbare alltägliche Dinge entnehmen (A2) sowie die Hauptinformationen von Fernsehmeldungen über Ereignisse erfassen, wenn der Kommentar durch das Bild unterstützt wird (A2+).
     * 1.2 - Leseverstehen
-        * 1.2.a - alltägliche Höflichkeitsformeln verwenden, um jemanden zu begrüßen oder anzusprechen (A2),
-        * 1.2.b - jemanden einladen und auf Einladungen reagieren (A2),
-        * 1.2.c - um Entschuldigung bitten und auf Entschuldigungen reagieren (A2),
-        * 1.2.d - sagen, was sie gern haben und was nicht (A2),
-        * 1.2.e - auf einfache Weise praktische Fragen des Alltags besprechen und Verabredungen treffen, wenn sie klar, langsam und direkt angesprochen werden (A2),
-        * 1.2.f - sich in einfachen Routinesituationen (Einkaufen, Essen, öffentliche Verkehrsmittel) verständigen und Informationen geben und erfragen (A2),
-        * 1.2.g - mit Formulierungshilfen die eigene Meinung zu lebenspraktischen Fragestellungen äußern, wenn diese Fragen ggf. in Kernpunkten wiederholt werden,
-        * 1.2.h - in einem Interview einfache Fragen beantworten und auf einfache Feststellungen reagieren (A2).
-    * 1.3 - Sprechen
-        * 1.3.a - eine kurze, einfache Präsentation zu einem vertrauten Thema geben (A2),
-        * 1.3.b - etwas erzählen und in Form einer einfachen Aufzählung berichten (A2),
-        * 1.3.c - kurz und einfach über eine Tätigkeit oder ein Ereignis berichten (A2).
-    * 1.4 - Schreiben
-        * 1.4.a - kurze, einfache Notizen und Mitteilungen schreiben, die sich auf unmittelbare Bedürfnisse und notwendige Dinge beziehen (A2),
-        * 1.4.b - einfache, persönliche Briefe und E-Mails schreiben (A2),
-        * 1.4.c - nach sprachlichen Vorgaben kurze einfache Texte (Berichte, Beschreibungen, Geschichten, Gedichte) verfassen (A2).
+        * 1.2.a - kurze, einfache persönliche Briefe und E-Mails verstehen (A2),
+        * 1.2.b - konkrete, voraussagbare Informationen in einfachen Alltagstexten auffinden, z.B. in Anzeigen, Prospekten, Speisekarten, Fahrplänen, Programmzeitschriften (A2),
+        * 1.2.c - gebräuchliche Zeichen und Schilder an öffentlichen Orten, z.B. Wegweiser, Warnungen vor Gefahr verstehen (A2),
+        * 1.2.d - aus einfacheren schriftlichen Materialien wie Briefen, Broschüren, Zeitungsartikeln (oder auch dem Niveau entsprechenden fiktionalen Texten) spezifische Informationen herausfinden (A2),
+        * 1.2.e - einfache Anleitungen für Apparate verstehen, mit denen sie im Alltag zu tun haben (A2).
+    * 1.3 - Sprechen - an Gesprächen teilnehmen
+        * 1.3.a - alltägliche Höflichkeitsformeln verwenden, um jemanden zu begrüßen oder anzusprechen (A2),
+        * 1.3.b - jemanden einladen und auf Einladungen reagieren (A2),
+        * 1.3.c - um Entschuldigung bitten und auf Entschuldigungen reagieren (A2),
+        * 1.3.d - sagen, was sie gern haben und was nicht (A2),
+        * 1.3.e - auf einfache Weise praktische Fragen des Alltags besprechen und Verabredungen treffen, wenn sie klar, langsam und direkt angesprochen werden (A2),
+        * 1.3.f - sich in einfachen Routinesituationen (Einkaufen, Essen, öffentliche Verkehrsmittel) verständigen und Informationen geben und erfragen (A2),
+        * 1.3.g - mit Formulierungshilfen die eigene Meinung zu lebenspraktischen Fragestellungen äußern, wenn diese Fragen ggf. in Kernpunkten wiederholt werden,
+        * 1.3.h - in einem Interview einfache Fragen beantworten und auf einfache Feststellungen reagieren (A2).
+    * 1.4 - Sprechen - Zusammenhängendes Sprechen
+        * 1.4.a - eine kurze, einfache Präsentation zu einem vertrauten Thema geben (A2),
+        * 1.4.b - etwas erzählen und in Form einer einfachen Aufzählung berichten (A2),
+        * 1.4.c - kurz und einfach über eine Tätigkeit oder ein Ereignis berichten (A2).
+    * 1.5 - Schreiben
+        * 1.5.a - kurze, einfache Notizen und Mitteilungen schreiben, die sich auf unmittelbare Bedürfnisse und notwendige Dinge beziehen (A2),
+        * 1.5.b - einfache, persönliche Briefe und E-Mails schreiben (A2),
+        * 1.5.c - nach sprachlichen Vorgaben kurze einfache Texte (Berichte, Beschreibungen, Geschichten, Gedichte) verfassen (A2).
     * 1.5 - Sprachmittlung
 * 2 - Verfügung über die sprachlichen Mittel
     * 2.1 - Wortschatz
