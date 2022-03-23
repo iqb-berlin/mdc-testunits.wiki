@@ -173,7 +173,7 @@ ID: 20, Datentyp: listsingleselect
     * erkennen
     * erschließen
     * bewerten
-* Information implizizt
+* Information implizit (ja/nein)
 
 # Kompetenzstufen Englisch
 ID: 19, Datentyp: listsingleselect
