@@ -3,7 +3,7 @@
 * [Was ist eine Testaufgabe?](Was-ist-eine-Testaufgabe%3F)
 
 #### Basisdaten
-* [ID](Identifizieren-einer-Testaufgabe:-ID)
+* [ID](Identifizieren-einer-Testaufgabe)
 
 #### Bildungsstandards
 * [Erste Fremdsprache (Englisch Französisch)](Bildungsstandards-f%C3%BCr-die-erste-Fremdsprache-(Englisch-Franz%C3%B6sisch)-f%C3%BCr-den-Haupt--und-Mittleren-Schulabschluss)
